@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joramwork2006-ui.github.io/joram-kays-portfolio/sitemap.xml
